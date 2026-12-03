@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Details of a single user in the User Management demo app.">
+  <title>User Details | User Management</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/common.js" defer></script>
+  <script src="../js/userDetails.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="pageTitle">
+      <h1 id="pageTitle">User details</h1>
+      <table id="detailsTable">
+        <tbody>
+          <tr><th scope="row">Name</th><td id="name"></td></tr>
+          <tr><th scope="row">Email</th><td id="email"></td></tr>
+          <tr><th scope="row">Role</th><td id="role"></td></tr>
+          <tr><th scope="row">Status</th><td id="status"></td></tr>
+        </tbody>
+      </table>
+      <p class="status" id="detailsStatus" role="status" aria-live="polite"></p>
+      <div class="actions-row">
+        <a class="btn" href="userListing.html">Back to user list</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

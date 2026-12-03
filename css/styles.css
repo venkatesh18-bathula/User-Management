@@ -1,0 +1,261 @@
+:root {
+  --color-bg: #f0f2f5;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-muted: #52606d;
+  --color-border: #cbd2d9;
+  --color-primary: #152cb0;
+  --color-primary-hover: #0f2090;
+  --color-danger: #b42318;
+  --color-success: #1e7b34;
+  --color-focus: #b45309;
+  --radius: 10px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --space: 1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+}
+
+main {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: calc(var(--space) * 2) var(--space);
+}
+
+h1 {
+  margin: 0 0 var(--space);
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- Cards and forms ---------- */
+
+.card {
+  width: 100%;
+  max-width: 26rem;
+  padding: calc(var(--space) * 2);
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card--wide {
+  max-width: 60rem;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: var(--space);
+}
+
+.form-control label {
+  font-weight: 600;
+}
+
+.required {
+  color: var(--color-danger);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+input[aria-invalid='true'],
+select[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}
+
+select:disabled {
+  background: var(--color-bg);
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.field-error {
+  margin: 0;
+  min-height: 1.25em;
+  font-size: 0.9rem;
+  color: var(--color-danger);
+}
+
+.status {
+  margin: var(--space) 0 0;
+  font-weight: 600;
+}
+
+.status:empty {
+  margin: 0;
+}
+
+.status--error {
+  color: var(--color-danger);
+}
+
+.status--success {
+  color: var(--color-success);
+}
+
+.form-footer {
+  margin: calc(var(--space) * 1.5) 0 0;
+  text-align: center;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: #fff;
+  background: var(--color-primary-hover);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn--secondary {
+  color: var(--color-primary);
+  background: transparent;
+  border: 2px solid var(--color-primary);
+}
+
+.btn--secondary:hover {
+  color: #fff;
+}
+
+.link-btn {
+  padding: 0;
+  font: inherit;
+  color: var(--color-primary);
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.link-btn--danger {
+  color: var(--color-danger);
+}
+
+/* ---------- Tables ---------- */
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space);
+}
+
+.page-header h1 {
+  margin: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+thead th {
+  color: #fff;
+  background: var(--color-primary);
+}
+
+tbody th {
+  width: 35%;
+  background: var(--color-bg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.empty {
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  margin-top: calc(var(--space) * 1.5);
+}
+
+.form-fields {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-fields legend {
+  margin-bottom: var(--space);
+  padding: 0;
+}

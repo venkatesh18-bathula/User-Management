@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create an account in the User Management demo app.">
+  <title>Register | User Management</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/common.js" defer></script>
+  <script src="../js/registration.js" defer></script>
+</head>
+<body>
+  <main>
+    <form id="registrationForm" class="card" novalidate>
+      <h1>Create an account</h1>
+      <p class="hint">Fields marked <span class="required" aria-hidden="true">*</span> are required.</p>
+
+      <div class="form-control">
+        <label for="name">Name <span class="required" aria-hidden="true">*</span></label>
+        <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="nameError">
+        <p class="field-error" id="nameError"></p>
+      </div>
+
+      <div class="form-control">
+        <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="emailError">
+        <p class="field-error" id="emailError"></p>
+      </div>
+
+      <div class="form-control">
+        <label for="password">Password <span class="required" aria-hidden="true">*</span></label>
+        <input type="password" id="password" name="password" autocomplete="new-password" required
+               aria-describedby="passwordHint passwordError">
+        <p class="hint" id="passwordHint">At least 8 characters with a letter, a number and one of @ $ ! % * # ? &amp;</p>
+        <p class="field-error" id="passwordError"></p>
+      </div>
+
+      <div class="form-control">
+        <label for="confirmPassword">Confirm password <span class="required" aria-hidden="true">*</span></label>
+        <input type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password" required
+               aria-describedby="confirmPasswordError">
+        <p class="field-error" id="confirmPasswordError"></p>
+      </div>
+
+      <div class="form-control">
+        <label for="role">Role <span class="required" aria-hidden="true">*</span></label>
+        <select id="role" name="role" required aria-describedby="roleError">
+          <option value="">Select a role</option>
+          <option value="admin">Admin</option>
+          <option value="user">User</option>
+        </select>
+        <p class="field-error" id="roleError"></p>
+      </div>
+
+      <div class="form-control">
+        <label for="status">Status <span class="required" aria-hidden="true">*</span></label>
+        <select id="status" name="status" required aria-describedby="statusError">
+          <option value="">Select a status</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+        <p class="field-error" id="statusError"></p>
+      </div>
+
+      <button type="submit" class="btn btn--block">Register</button>
+      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+
+      <p class="form-footer">Already have an account? <a href="../index.html">Log in</a></p>
+    </form>
+  </main>
+</body>
+</html>

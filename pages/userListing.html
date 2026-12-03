@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="List of registered users in the User Management demo app.">
+  <title>Users | User Management</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/common.js" defer></script>
+  <script src="../js/userListing.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="card card--wide" aria-labelledby="pageTitle">
+      <header class="page-header">
+        <h1 id="pageTitle">Users</h1>
+        <p id="welcome"></p>
+        <button type="button" class="btn btn--secondary" id="logoutButton">Log out</button>
+      </header>
+
+      <div class="table-wrapper">
+        <table>
+          <caption class="hint">All users stored in this browser</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Email</th>
+              <th scope="col">Role</th>
+              <th scope="col">Status</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="userTableBody"></tbody>
+        </table>
+      </div>
+      <p class="status" id="listStatus" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
